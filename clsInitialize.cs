@@ -100,6 +100,13 @@ namespace IFCA.Business.Customization.WKD
                         clsARChargeBillList objARChargeBillList = new clsARChargeBillList();
                         objARChargeBillList.Init(objPage);
                         break;
+                    #region WKD-202
+                    case "LOADING":
+                        clsLoading objLoading = new clsLoading();
+                        objLoading.Init(objPage);
+                        break;
+                    #endregion
+
                     default:
                         break;
                 }

@@ -63,196 +63,196 @@
   <ItemGroup>
     <Reference Include="ChnCharInfo, Version=1.0.0.0, Culture=neutral, PublicKeyToken=18f031bd02e5e291, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\ChnCharInfo.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\ChnCharInfo.dll</HintPath>
     </Reference>
     <Reference Include="ComponentArt.Web.UI">
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\ComponentArt.Web.UI.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\ComponentArt.Web.UI.dll</HintPath>
     </Reference>
     <Reference Include="ConcurrentHashtable, Version=1.3.2.0, Culture=neutral, PublicKeyToken=c899ef0f215aefe4, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\ConcurrentHashtable.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\ConcurrentHashtable.dll</HintPath>
     </Reference>
     <Reference Include="DotNetTextBox, Version=3.4.0.0, Culture=neutral, PublicKeyToken=4577255b0d2d7147, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\DotNetTextBox.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\DotNetTextBox.dll</HintPath>
     </Reference>
     <Reference Include="Enyim.Caching, Version=1.2.0.0, Culture=neutral, PublicKeyToken=40f97f246b9c5f07, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Enyim.Caching.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Enyim.Caching.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.BL, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=8db5eaffdc67b890, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.BL.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.BL.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.Business.Tables.BusinessEntity, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=a2a86bd46a025f98, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.Business.Tables.BusinessEntity.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.Business.Tables.BusinessEntity.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.Business.Tables.DBAdapter, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=73352de1eb6e0a8b, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.Business.Tables.DBAdapter.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.Business.Tables.DBAdapter.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.Business.Tables.SchemaImporter, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=b854b2a51e4008cf, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.Business.Tables.SchemaImporter.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.Business.Tables.SchemaImporter.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.Business.Views.BusinessEntity">
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.Business.Views.BusinessEntity.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.Business.Views.BusinessEntity.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.Business.Views.DBAdapter">
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.Business.Views.DBAdapter.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.Business.Views.DBAdapter.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.Business.Views.SchemaImporter">
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.Business.Views.SchemaImporter.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.Business.Views.SchemaImporter.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.BusinessEntity, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=5be2bc98e4e6014b, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.BusinessEntity.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.BusinessEntity.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.DBAdapter, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=317ae61575d5a69a, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.DBAdapter.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.DBAdapter.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.IM, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=2b0425344356ec11, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.IM.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.IM.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.IM.Interface, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=0d46481ac6a246c7, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.IM.Interface.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.IM.Interface.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.UI, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=58af3680bfe5befb, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.UI.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.UI.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.Utility, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=21d4fb4d4c398bb3, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.Utility.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.Utility.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.WCF, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=a11dd94b0acd598e, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.WCF.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.WCF.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.Workflow, Version=2007.1.25.0, Culture=neutral, PublicKeyToken=d7f40defe375ce43, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.Workflow.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.Workflow.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.Workflow.Services, Version=2009.4.1.0, Culture=neutral, PublicKeyToken=c23edf0a0500ad4b, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.Workflow.Services.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.Workflow.Services.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Framework.WorkflowEngine, Version=2.0.0.0, Culture=neutral, PublicKeyToken=1d80ea624f849e31, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Framework.WorkflowEngine.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Framework.WorkflowEngine.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.PDA.Entity, Version=1.0.2900.32675, Culture=neutral, PublicKeyToken=7966f63682767afe, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.PDA.Entity.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.PDA.Entity.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Web.Access, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=5710dd38bfd5a3d5, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Web.Access.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Web.Access.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Web.AutoCode, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=ae8656fc03e1c3af, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Web.AutoCode.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Web.AutoCode.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Web.Common, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=a8a92520b64a26e8, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Web.Common.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Web.Common.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Web.Files, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=04e508c825a9e4de, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Web.Files.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Web.Files.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Web.IM, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=9fcc6d31599b21f1, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Web.IM.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Web.IM.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Web.Reports, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=5e9dcdc2d07065ff, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Web.Reports.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Web.Reports.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Web.Services, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b36f56813df95b87, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Web.Services.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Web.Services.dll</HintPath>
     </Reference>
     <Reference Include="IFCA.Web.UI, Version=2009.8.5.1, Culture=neutral, PublicKeyToken=2a7456f1717ddebf, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\IFCA.Web.UI.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\IFCA.Web.UI.dll</HintPath>
     </Reference>
     <Reference Include="Infragistics2.WebUI.Misc.v11.1">
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Infragistics2.WebUI.Misc.v11.1.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Infragistics2.WebUI.Misc.v11.1.dll</HintPath>
     </Reference>
     <Reference Include="Infragistics2.WebUI.Shared.v11.1">
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Infragistics2.WebUI.Shared.v11.1.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Infragistics2.WebUI.Shared.v11.1.dll</HintPath>
     </Reference>
     <Reference Include="Infragistics2.WebUI.UltraWebGrid.v11.1">
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Infragistics2.WebUI.UltraWebGrid.v11.1.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Infragistics2.WebUI.UltraWebGrid.v11.1.dll</HintPath>
     </Reference>
     <Reference Include="Infragistics2.WebUI.UltraWebNavigator.v11.1">
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Infragistics2.WebUI.UltraWebNavigator.v11.1.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Infragistics2.WebUI.UltraWebNavigator.v11.1.dll</HintPath>
     </Reference>
     <Reference Include="Infragistics2.WebUI.UltraWebTab.v11.1">
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Infragistics2.WebUI.UltraWebTab.v11.1.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Infragistics2.WebUI.UltraWebTab.v11.1.dll</HintPath>
     </Reference>
     <Reference Include="Infragistics2.WebUI.WebCombo.v11.1">
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Infragistics2.WebUI.WebCombo.v11.1.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Infragistics2.WebUI.WebCombo.v11.1.dll</HintPath>
     </Reference>
     <Reference Include="Infragistics2.WebUI.WebDataInput.v11.1">
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Infragistics2.WebUI.WebDataInput.v11.1.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Infragistics2.WebUI.WebDataInput.v11.1.dll</HintPath>
     </Reference>
     <Reference Include="Infragistics2.WebUI.WebDateChooser.v11.1">
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Infragistics2.WebUI.WebDateChooser.v11.1.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Infragistics2.WebUI.WebDateChooser.v11.1.dll</HintPath>
     </Reference>
     <Reference Include="Infragistics2.WebUI.WebHtmlEditor.v11.1">
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Infragistics2.WebUI.WebHtmlEditor.v11.1.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Infragistics2.WebUI.WebHtmlEditor.v11.1.dll</HintPath>
     </Reference>
     <Reference Include="Infragistics2.WebUI.WebSchedule.v11.1">
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Infragistics2.WebUI.WebSchedule.v11.1.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Infragistics2.WebUI.WebSchedule.v11.1.dll</HintPath>
     </Reference>
     <Reference Include="Infragistics2.WebUI.WebSpellChecker.v11.1">
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Infragistics2.WebUI.WebSpellChecker.v11.1.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Infragistics2.WebUI.WebSpellChecker.v11.1.dll</HintPath>
     </Reference>
     <Reference Include="Infralution.Licensing, Version=3.7.5.0, Culture=neutral, PublicKeyToken=428c7fb316ce8f5d, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Infralution.Licensing.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Infralution.Licensing.dll</HintPath>
     </Reference>
     <Reference Include="log4net, Version=1.2.10.0, Culture=neutral, PublicKeyToken=1b44e1d426115821, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\log4net.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\log4net.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.Practices.EnterpriseLibrary.Common, Version=4.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Microsoft.Practices.EnterpriseLibrary.Common.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Microsoft.Practices.EnterpriseLibrary.Common.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.Practices.EnterpriseLibrary.Data, Version=4.1.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Microsoft.Practices.EnterpriseLibrary.Data.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Microsoft.Practices.EnterpriseLibrary.Data.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.Practices.ObjectBuilder2, Version=2.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Microsoft.Practices.ObjectBuilder2.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Microsoft.Practices.ObjectBuilder2.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.ReportViewer.WebForms, Version=12.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Microsoft.ReportViewer.WebForms.DLL</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Microsoft.ReportViewer.WebForms.DLL</HintPath>
     </Reference>
     <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\Newtonsoft.Json.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\Newtonsoft.Json.dll</HintPath>
     </Reference>
     <Reference Include="SD.LLBLGen.Pro.DQE.SqlServer.NET20, Version=2.6.0.0, Culture=neutral, PublicKeyToken=ca73b74ba4e3ff27, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\SD.LLBLGen.Pro.DQE.SqlServer.NET20.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\SD.LLBLGen.Pro.DQE.SqlServer.NET20.dll</HintPath>
     </Reference>
     <Reference Include="SD.LLBLGen.Pro.LinqSupportClasses.NET35, Version=2.6.0.0, Culture=neutral, PublicKeyToken=ca73b74ba4e3ff27, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\SD.LLBLGen.Pro.LinqSupportClasses.NET35.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\SD.LLBLGen.Pro.LinqSupportClasses.NET35.dll</HintPath>
     </Reference>
     <Reference Include="SD.LLBLGen.Pro.ORMSupportClasses.NET20, Version=2.6.0.0, Culture=neutral, PublicKeyToken=ca73b74ba4e3ff27, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\..\..\..\..\..\Desktop\New folder (3)\SD.LLBLGen.Pro.ORMSupportClasses.NET20.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\SD.LLBLGen.Pro.ORMSupportClasses.NET20.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core">
@@ -261,7 +261,7 @@
     <Reference Include="System.Drawing" />
     <Reference Include="System.Threading, Version=1.0.3058.34407, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\..\PropertyNet\Bin\System.Threading.dll</HintPath>
+      <HintPath>C:\IFCA SOFTWARE\WKD\Bin\System.Threading.dll</HintPath>
     </Reference>
     <Reference Include="System.Web" />
     <Reference Include="System.Xml.Linq">
@@ -285,6 +285,7 @@
     <Compile Include="CashFLow\clsACPaymentBookEdit.cs" />
     <Compile Include="CashFLow\clsACPaymentListPrint.cs" />
     <Compile Include="clsInitialize.cs" />
+    <Compile Include="clsLoading.cs" />
     <Compile Include="Common\clsClientScript.cs" />
     <Compile Include="Common\clsFindControl.cs" />
     <Compile Include="Common\clsJSONParam.cs" />
